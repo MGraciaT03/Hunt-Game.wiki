@@ -31,6 +31,7 @@ Para disparar pulsar click izquierdo, es necesario tener balas recargadas, sino,
 Cada tiempo irán saliendo un total de 11 animales diferentes por la pantalla del juego.
 
 Los animales que no están permitidos dispararlos y el jugador debe dejar que se marchen son:
+
     • Cigüeña
     • Lobo
     • Oso
